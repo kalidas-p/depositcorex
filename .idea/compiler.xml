@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="iam-service" />
+        <module name="api-gateway" />
+        <module name="transaction-service" />
+        <module name="interest-service" />
+        <module name="statements-service" />
+        <module name="hold-lien-service" />
+        <module name="td-servicing-service" />
+        <module name="eureka-server" />
+        <module name="notifications-service" />
+      </profile>
+      <profile name="Annotation profile for product-config-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="customer-onboarding-service" />
+        <module name="product-config-service" />
+        <module name="casa-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-gateway" options="-parameters" />
+      <module name="casa-service" options="-parameters" />
+      <module name="customer-onboarding-service" options="-parameters" />
+      <module name="eureka-server" options="-parameters" />
+      <module name="hold-lien-service" options="-parameters" />
+      <module name="iam-service" options="-parameters" />
+      <module name="interest-service" options="-parameters" />
+      <module name="notifications-service" options="-parameters" />
+      <module name="product-config-service" options="-parameters" />
+      <module name="statements-service" options="-parameters" />
+      <module name="td-servicing-service" options="-parameters" />
+      <module name="transaction-service" options="-parameters" />
+    </option>
+  </component>
+</project>

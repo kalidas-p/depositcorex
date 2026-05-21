@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/FullStackProject/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/eureka-server/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.1/iam-service/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.2/customer-onboarding-service/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.3/CASA/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.4/DepositCoreX/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.5/Transaction/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.6/interest-service/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.7/Hold&amp;Lien SI/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.8/td-servicing-service/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.9/statements-service/pom.xml" />
+        <option value="$PROJECT_DIR$/FullStackProject/Module_2.10/notifications-service/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
